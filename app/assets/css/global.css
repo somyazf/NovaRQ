@@ -1,0 +1,38 @@
+@import "tailwindcss";
+@font-face {
+  font-family: IranSansWeb;
+  src: url(~/assets/fonts/eot/IRANSansWeb.eot) format("eot"),
+  url(~/assets/fonts/ttf/IRANSansWeb.ttf) format("ttf"),
+  url(~/assets/fonts/woff/IRANSansWeb.woff) format("woff");
+}
+
+@font-face {
+  font-family: IranSansWeb_Bold;
+  src: url(~/assets/fonts/eot/IRANSansWeb_Bold.eot) format("eot"),
+  url(~/assets/fonts/ttf/IRANSansWeb_Bold.ttf) format("ttf"),
+  url(~/assets/fonts/woff/IRANSansWeb_Bold.woff) format("woff");
+}
+
+@font-face {
+  font-family: IranSansWeb_Black;
+  src: url(~/assets/fonts/eot/IRANSansWeb_Black.eot) format("eot"),
+  url(~/assets/fonts/ttf/IRANSansWeb_Black.ttf) format("ttf"),
+  url(~/assets/fonts/woff/IRANSansWeb_Black.woff) format("woff");
+}
+body {
+  font-family: IranSansWeb;
+  direction: rtl;
+}
+
+:root {
+  font-synthesis: none;
+  --frame-width: 1440px;
+  --content-width: 1160px;
+  --card-gap: 20px;
+  --card-radius: 24px;
+  --card-padding: 28px;
+  --color-ink: #282044;
+  --color-purple: #7136df;
+  --color-lavender: #f3edff;
+  --color-background: #ffffff;
+}
