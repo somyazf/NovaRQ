@@ -46,11 +46,11 @@
 
         <!-- دکمه‌های اقدام (CTA) -->
         <div class="cta-buttons">
-          <NuxtLink to="/register" class="btn-primary">
+          <NuxtLink class="btn-primary">
             شروع رایگان
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18L9 12L15 6" stroke-linecap="round" stroke-linejoin="round"/></svg>
           </NuxtLink>
-          <NuxtLink to="/features" class="btn-secondary">
+          <NuxtLink class="btn-secondary">
             مشاهده امکانات
           </NuxtLink>
         </div>

@@ -3,7 +3,7 @@ const footerLinks = [
   { label: 'محصولات', href: '#pricing' },
   { label: 'امکانات', href: '#capabilities' },
   { label: 'درباره ما', href: '#about' },
-  { label: 'تماس با ما', href: '/contactus' },
+  { label: 'تماس با ما', href: '#contactus' },
 ] as const
 
 // --- داده‌ها ---

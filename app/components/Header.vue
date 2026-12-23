@@ -11,7 +11,7 @@
     <nav class="header-center">
       <ul class="menu">
         <li>
-          <NuxtLink to="/features" class="menu-link">
+          <NuxtLink class="menu-link">
             امکانات
             <!-- آیکون فلش پایین -->
             <svg class="dropdown-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
@@ -19,22 +19,22 @@
             </svg>
           </NuxtLink>
         </li>
-        <li><NuxtLink to="/users" class="menu-link">کاربران</NuxtLink></li>
-        <li><NuxtLink to="/faq" class="menu-link">سوالات متداول</NuxtLink></li>
-        <li><NuxtLink to="/about" class="menu-link">درباره ما</NuxtLink></li>
+        <li><NuxtLink class="menu-link">کاربران</NuxtLink></li>
+        <li><NuxtLink class="menu-link">سوالات متداول</NuxtLink></li>
+        <li><NuxtLink class="menu-link">درباره ما</NuxtLink></li>
       </ul>
     </nav>
 
     <!-- ستون چپ: دکمه‌های ورود و ثبت‌نام -->
     <div class="header-left">
-      <NuxtLink to="/login" class="login-link">
+      <NuxtLink class="login-link">
         <svg class="user-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
           <path d="M20 21V19C20 17.9391 19.5786 16.9217 18.8284 16.1716C18.0783 15.4214 17.0609 15 16 15H8C6.93913 15 5.92172 15.4214 5.17157 16.1716C4.42143 16.9217 4 17.9391 4 19V21" stroke-linecap="round" stroke-linejoin="round"/>
           <circle cx="12" cy="7" r="4" stroke-linecap="round" stroke-linejoin="round"/>
         </svg>
         ورود
       </NuxtLink>
-      <NuxtLink to="/register" class="register-btn">
+      <NuxtLink class="register-btn">
         <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
           <path d="M15 18L9 12L15 6" stroke-linecap="round" stroke-linejoin="round"/>
         </svg>
